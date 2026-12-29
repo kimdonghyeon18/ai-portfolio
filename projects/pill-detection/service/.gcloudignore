@@ -1,0 +1,5 @@
+# .gitignore와 달리 models/의 ONNX 파일은 함께 올려야 한다
+tests
+__pycache__
+.pytest_cache
+.venv
